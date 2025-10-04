@@ -1,0 +1,253 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>diary2glitter</title>
+
+<style>
+html{
+	overscroll-behavior:none;
+}
+
+img{
+	image-rendering: pixelated;
+}
+
+@font-face {
+  font-family: 'SF Pro'; /* Choose a name for your font */
+  src: url('fonts/SFPROREGULAR.otf') format('otf');
+  font-weight: normal; /* Define font weight if applicable */
+  font-style: normal; /* Define font style if applicable */
+}
+
+@font-face {
+  font-family: 'SF Pro'; /* Choose a name for your font */
+  src: url('fonts/SFPROBOLD.otf') format('otf');
+  font-weight: bold; /* Define font weight if applicable */
+  font-style: normal; /* Define font style if applicable */
+}
+
+/* Apply the font to elements */
+body {
+  font-family: 'SF Pro', sans-serif; /* Use your defined font-family name */
+	margin:0px;
+	color: #3D3D3D;
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+}
+
+.hero{
+	/* background-color: #F5F4F5; */
+	/* padding:24px 160px; */
+	font-weight:bold;
+	font-size:20px;
+}
+
+.contentWrapper{
+	/* background:yellow; */
+	max-width:900px;
+	margin:48px;
+	width: calc(100% - 96px);
+}
+
+a {
+	color: #F64694;
+}
+
+.date{
+	color: #999999;
+	font-size:12px;
+	width:100%;
+	text-align:center;
+}
+
+.entry{
+margin:120px 0px;
+	display:flex;
+	flex-direction:column;
+	gap:32px;
+}
+
+#title{
+	height:auto;
+	width:100%;
+}
+
+
+.glitterEntry{
+
+	position:relative;
+}
+
+.glitterEntry img{
+		border: 1px solid rgba(0,0,0,.1);
+	width:100%;
+}
+
+.glitterEntry:hover img{
+	border: 1px solid rgba(0,0,0,.3);
+	transition:.2s border;
+	cursor:default;
+}
+
+.uibar{
+	width:100%;
+}
+
+/* .contentWrapper:read-write:focus {
+     outline: none;
+} */
+
+*:read-write:focus {
+     outline: none;
+}
+
+#link{
+	cursor:pointer;
+}
+
+
+
+
+.downloadButton{
+	padding:6px;
+	background:white;
+	border:1px solid rgba(0,0,0,.3);
+	border-radius:8px;
+	position:absolute;
+	top:16px;
+	right:16px;
+	cursor:pointer;
+	text-decoration:none;
+	color:#3D3D3D;
+	opacity:0;
+	/* display:none; */
+	pointer-events:none;
+	transition: .2s opacity;
+	box-shadow: 0px 1px 2px rgba(0,0,0,.2);
+	font-size:12px;
+	font-weight:bold;
+}
+
+.glitterEntry:hover .downloadButton{
+	opacity:1;
+	/* display:block; */
+	pointer-events:all;
+	transition: .2s opacity;
+}
+</style>
+</head>
+<body>
+	<img class="uibar" src="img/ui.png">
+	<div class="contentWrapper" contenteditable="true">
+
+		<div class="glitterEntry" contenteditable="true">
+		<img  src="img/title.gif" contenteditable="true" />
+			<a class="downloadButton" contenteditable="false"
+			href="img/title.gif" download="title.gif">Download</a>
+		</div>
+	<p>Excerpts from my daily Notes app diary turned into glitter text.
+	<br><br>A work in progress by Jackie Liu (<a id="link" onclick=openLink() href="https://jackieis.online" target="_blank">jackieis.online</a>).</p>
+	<p>~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~</p>
+
+	<div class="entry" contenteditable="false">
+		<p class="date" contenteditable="false">July 21, 2025 at 7:51 AM</p>
+		<div class="glitterEntry" contenteditable="true">
+		<img  src="img/7-21.gif" contenteditable="true" />
+			<a class="downloadButton" contenteditable="false"
+			href="img/7-21.gif" download="7-17-2025.gif">Download</a>
+		</div>
+	</div>
+
+
+		<div class="entry" contenteditable="false">
+		<p class="date" contenteditable="false">July 20, 2025 at 12:11 PM</p>
+		<div class="glitterEntry" contenteditable="true">
+		<img  src="img/7-20.gif" contenteditable="true" />
+			<a class="downloadButton" contenteditable="false"
+			href="img/7-20.gif" download="7-20-2025.gif">Download</a>
+		</div>
+	</div>
+
+
+			<div class="entry" contenteditable="false">
+		<p class="date" contenteditable="false">July 19, 2025 at 10:18 PM</p>
+		<div class="glitterEntry" contenteditable="true">
+		<img  src="img/7-19.gif" contenteditable="true" />
+			<a class="downloadButton" contenteditable="false"
+			href="img/7-19.gif" download="7-19-2025.gif">Download</a>
+		</div>
+	</div>
+
+
+				<div class="entry" contenteditable="false">
+		<p class="date" contenteditable="false">July 18, 2025 at 9:19 PM</p>
+		<div class="glitterEntry" contenteditable="true">
+		<img  src="img/7-18.gif" contenteditable="true" />
+			<a class="downloadButton" contenteditable="false"
+			href="img/7-18.gif" download="7-18-2025.gif">Download</a>
+		</div>
+	</div>
+
+					<div class="entry" contenteditable="false">
+		<p class="date" contenteditable="false">July 17, 2025 at 12:42 PM</p>
+		<div class="glitterEntry" contenteditable="true">
+		<img  src="img/7-17.gif" contenteditable="true" />
+			<a class="downloadButton" contenteditable="false"
+			href="img/7-17.gif" download="7-17-2025.gif">Download</a>
+		</div>
+	</div>
+
+
+						<div class="entry" contenteditable="false">
+		<p class="date" contenteditable="false">July 16, 2025 at 4:28 PM</p>
+		<div class="glitterEntry" contenteditable="true">
+		<img  src="img/7-16.gif" contenteditable="true" />
+			<a class="downloadButton" contenteditable="false"
+			href="img/7-16.gif" download="7-16-2025.gif">Download</a>
+		</div>
+	</div>
+
+							<div class="entry" contenteditable="false">
+		<p class="date" contenteditable="false">July 15, 2025 at 11:55 AM</p>
+		<div class="glitterEntry" contenteditable="true">
+		<img  src="img/7-15.gif" contenteditable="true" />
+			<a class="downloadButton" contenteditable="false"
+			href="img/7-15.gif" download="7-15-2025.gif">Download</a>
+		</div>
+	</div>
+
+
+
+							<div class="entry" contenteditable="false">
+		<p class="date" contenteditable="false">July 14, 2025 at 1:04 PM</p>
+		<div class="glitterEntry" contenteditable="true">
+		<img  src="img/7-14.gif" contenteditable="true" />
+			<a class="downloadButton" contenteditable="false"
+			href="img/7-14.gif" download="7-14-2025.gif">Download</a>
+		</div>
+	</div>
+
+
+
+							<div class="entry" contenteditable="false">
+		<p class="date" contenteditable="false">July 13, 2025 at 9:18 AM</p>
+		<div class="glitterEntry" contenteditable="true">
+		<img  src="img/7-13.gif" contenteditable="true" />
+			<a class="downloadButton" contenteditable="false"
+			href="img/7-13.gif" download="7-13-2025.gif">Download</a>
+		</div>
+	</div>
+
+
+
+		</div>
+</body>
+<script>
+
+	function openLink(){
+		window.open('https://jackieis.online', '_blank');
+	}
+</script>
+</html>
